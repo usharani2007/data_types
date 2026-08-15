@@ -1,0 +1,16 @@
+types_rices=("basmathirice","sonamasririce","oldrice","rationsrice",)
+print(types_rices)
+print(type(types_rices))
+
+mens_waer=("shrits","tshirts","mensshrit",)
+print(mens_wear)
+print(type(mens_wear)
+
+tv_channels=("zeetelugu","maatv","etvtelugu","zeemoives","satrmaamucic",)
+print(tv_channels)
+print(type(tv_channels))
+
+shampoos_types=("doveshamppo","karthikaaashampoo","meerashampoo","clincshampoo","tresumeeshampoo","patineshampoo,"indhulekhashmapoo")
+print(shampoos)
+print(types(shampoos))
+
